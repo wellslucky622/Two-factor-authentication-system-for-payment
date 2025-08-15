@@ -254,7 +254,6 @@
     )
   )
 )
-
 ;; Complete payment without 2FA (for direct payments)
 (define-public (complete-payment-direct (payment-id uint))
   (begin
