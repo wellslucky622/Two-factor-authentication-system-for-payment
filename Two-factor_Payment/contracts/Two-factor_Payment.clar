@@ -303,7 +303,6 @@
     )
   )
 )
-
 ;; Simple 2FA code verification (without payment)
 (define-public (verify-2fa-code (code-hash (buff 32)))
   (begin
