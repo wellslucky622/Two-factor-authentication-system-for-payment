@@ -191,7 +191,6 @@
     )
   )
 )
-
 ;; Initiate payment with 2FA requirement
 (define-public (initiate-payment (to principal) (amount uint) (requires-2fa bool))
   (begin
