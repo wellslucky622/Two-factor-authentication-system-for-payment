@@ -270,7 +270,6 @@
     )
   )
 )
-
 ;; Internal function to complete payment
 (define-private (complete-payment-internal (payment-id uint))
   (let ((payment-data (unwrap! (map-get? pending-payments { payment-id: payment-id }) ERR-PAYMENT-NOT-FOUND)))
