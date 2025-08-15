@@ -138,7 +138,6 @@
     )
   )
 )
-
 ;; Deposit funds to user balance
 (define-public (deposit (amount uint))
   (begin
