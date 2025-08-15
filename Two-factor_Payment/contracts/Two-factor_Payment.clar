@@ -118,7 +118,6 @@
 )
 
 ;; Public functions
-
 ;; Register user with 2FA
 (define-public (register-user (public-key (buff 33)) (phone-hash (buff 32)))
   (begin
