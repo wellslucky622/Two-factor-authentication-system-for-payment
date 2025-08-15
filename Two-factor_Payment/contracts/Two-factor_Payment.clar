@@ -154,7 +154,6 @@
     )
   )
 )
-
 ;; Generate 2FA code for payment
 (define-public (generate-2fa-code (code-hash (buff 32)) (payment-id uint))
   (begin
