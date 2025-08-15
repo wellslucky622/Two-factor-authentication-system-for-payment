@@ -226,7 +226,6 @@
     )
   )
 )
-
 ;; Complete payment with 2FA verification
 (define-public (complete-payment-with-2fa (payment-id uint) (code-hash (buff 32)))
   (begin
