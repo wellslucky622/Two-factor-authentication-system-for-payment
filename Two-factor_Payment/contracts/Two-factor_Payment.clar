@@ -173,7 +173,6 @@
     )
   )
 )
-
 ;; Generate standalone 2FA code (not tied to payment)
 (define-public (generate-standalone-2fa-code (code-hash (buff 32)))
   (begin
